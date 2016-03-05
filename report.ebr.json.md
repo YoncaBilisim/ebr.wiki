@@ -19,7 +19,7 @@ Bu dosya her rapor için ayrı ayrı olur. Örneğin
 ## title
 Rapor pernceresind ve menüde gösterilecek başlık için kullanılır
 ## datasource
-Bu rapor hangi veritabanından çalıştırılacak. Detaylar için [abys.conf](../abys.conf) dosyasına bakabilirsiniz
+Bu rapor hangi veritabanından çalıştırılacak. Detaylar için [[ebr.conf]] dosyasına bakabilirsiniz
 ## fields
 Bu değer sadece **sql raporları için** ekranda görünecek parametreleri tanımlar. Jasper raporları için jrxml içerisindeki parametreler bakılıp `isForPrompt="true"` olanlar parametre girişinde gösterilir.
 
